@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Moon, Sun } from "lucide-react";
 import { useState, useEffect } from "react";
+import logoUrl from "@assets/generated_images/Veefibe_Solutions_company_logo_952f6e34.png";
 
 export function Header() {
   const [isDark, setIsDark] = useState(false);
@@ -24,11 +25,12 @@ export function Header() {
   return (
     <header className="border-b bg-background px-4 py-3">
       <div className="max-w-4xl mx-auto flex items-center justify-between">
-        <div className="flex items-center space-x-2">
-          <div className="w-8 h-8 bg-primary rounded flex items-center justify-center">
-            <span className="text-primary-foreground font-semibold text-sm">V</span>
-          </div>
-          <h1 className="text-lg font-semibold text-foreground">Veefibe Solutions</h1>
+        <div className="flex items-center space-x-3">
+          <img 
+            src={logoUrl} 
+            alt="Veefibe Solutions Logo" 
+            className="h-8 w-auto"
+          />
         </div>
         <Button
           variant="ghost"
