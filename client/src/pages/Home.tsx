@@ -3,7 +3,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { useLocation } from "wouter";
 import { Wifi, Camera, Plus, Phone, Shield, Home as HomeIcon, Users, Award } from "lucide-react";
-import logoUrl from "@assets/CCTV BroadBand Wi - Fi Automation Security Survilliance_1757834960201.jpg";
+import logoUrl from "@assets/Vee_Logo-removebg-preview_1757835874083.png";
 
 export default function Home() {
   const [, setLocation] = useLocation();
@@ -212,11 +212,11 @@ export default function Home() {
           <p className="text-muted-foreground mb-2">
             Need immediate assistance? Call us at{" "}
             <a 
-              href="tel:9119977767" 
+              href="tel:+919119977767" 
               className="text-primary hover:underline font-medium"
               data-testid="link-quick-call"
             >
-              9119977767
+              +91-9119977767
             </a>
           </p>
           <p className="text-sm text-muted-foreground">

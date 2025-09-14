@@ -8,7 +8,7 @@ interface ContactUsProps {
 }
 
 const contactInfo = {
-  phone: "9119977767",
+  phone: "+91-9119977767",
   email: "info@veefibe.in",
   address: "Narghat, Mirzapur",
   whatsapp: [
