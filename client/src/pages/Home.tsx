@@ -62,7 +62,8 @@ export default function Home() {
     }
   ];
 
-  const partners = ["CP Plus", "Dahua Technology", "Hikvision", "Honeywell", "Fortune Group"];
+  const securityPartners = ["CP Plus", "Dahua Technology", "Hikvision", "Honeywell", "Fortune Group"];
+  const networkPartners = ["Railwire", "Jio", "Airtel"];
 
   return (
     <div className="max-w-6xl mx-auto space-y-8">
@@ -169,13 +170,32 @@ export default function Home() {
             <CardTitle className="text-center">Authorized Partnerships</CardTitle>
           </CardHeader>
           <CardContent>
-            <p className="text-center text-muted-foreground mb-4">
-              We are proud partners with leading global security brands
+            <p className="text-center text-muted-foreground mb-6">
+              We are proud partners with leading global brands in security and telecommunications
             </p>
-            <div className="flex flex-wrap justify-center gap-2">
-              {partners.map((partner, index) => (
-                <Badge key={index} variant="outline">{partner}</Badge>
-              ))}
+            
+            {/* Network Partners */}
+            <div className="mb-6">
+              <h4 className="text-center font-medium mb-3 text-foreground">Network Partners</h4>
+              <div className="flex flex-wrap justify-center gap-2">
+                {networkPartners.map((partner, index) => (
+                  <Badge key={`network-${index}`} variant="default" data-testid={`partner-network-${partner.toLowerCase()}`}>
+                    {partner}
+                  </Badge>
+                ))}
+              </div>
+            </div>
+
+            {/* Security Partners */}
+            <div>
+              <h4 className="text-center font-medium mb-3 text-foreground">Security & Technology Partners</h4>
+              <div className="flex flex-wrap justify-center gap-2">
+                {securityPartners.map((partner, index) => (
+                  <Badge key={`security-${index}`} variant="outline" data-testid={`partner-security-${partner.toLowerCase().replace(/\s+/g, '-')}`}>
+                    {partner}
+                  </Badge>
+                ))}
+              </div>
             </div>
           </CardContent>
         </Card>
