@@ -8,8 +8,9 @@ interface ContactUsProps {
 }
 
 const contactInfo = {
-  phone: "123-456-7890",
-  email: "support@veefibe.com",
+  phone: "9119977767",
+  email: "info@veefibe.in",
+  address: "Narghat, Mirzapur",
   whatsapp: [
     { number: "9119977767", label: "Technical Support" },
     { number: "7571989909", label: "Customer Service" },
@@ -114,6 +115,16 @@ export function ContactUs({ onBack }: ContactUsProps) {
                 </div>
               </Button>
             ))}
+          </CardContent>
+        </Card>
+
+        {/* Address */}
+        <Card>
+          <CardContent className="pt-6">
+            <div className="text-center text-sm text-muted-foreground">
+              <p className="font-medium mb-2">Our Location</p>
+              <p>{contactInfo.address}</p>
+            </div>
           </CardContent>
         </Card>
 

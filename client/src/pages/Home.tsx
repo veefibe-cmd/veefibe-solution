@@ -60,11 +60,11 @@ export default function Home() {
         <p className="text-sm text-muted-foreground">
           Need immediate assistance? Call us at{" "}
           <a 
-            href="tel:123-456-7890" 
+            href="tel:9119977767" 
             className="text-primary hover:underline"
             data-testid="link-quick-call"
           >
-            123-456-7890
+            9119977767
           </a>
         </p>
       </div>
