@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Moon, Sun } from "lucide-react";
 import { useState, useEffect } from "react";
-import logoUrl from "@assets/generated_images/Veefibe_Solutions_company_logo_952f6e34.png";
+import logoUrl from "@assets/CCTV BroadBand Wi - Fi Automation Security Survilliance_1757834960201.jpg";
 
 export function Header() {
   const [isDark, setIsDark] = useState(false);
