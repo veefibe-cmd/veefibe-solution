@@ -1,0 +1,117 @@
+1. User Interface Design Concepts
+Overall Layout:
+
+Home Screen: Simple dashboard with four clearly labeled buttons/icons:
+
+Submit Internet Complaint
+Report CCTV Issue
+Book New Installation
+Contact Us
+Bottom Navigation Bar or Hamburger Menu (optional):
+
+Home
+WhatsApp Contacts
+About / Support Info
+Forms:
+
+Clean, minimal forms with labels and input fields.
+Use input validation with user-friendly error feedback.
+Date pickers or dropdowns where applicable.
+Wireframe Ideas:
+
+Home Screen:
+ copy
+---------------------------------
+| Veefibe Solutions Logo / Name |
+|-------------------------------|
+| [Internet Complaint]          |
+| [CCTV Reporting]              |
+| [New Customer Booking]        |
+| [Contact Us]                  |
+---------------------------------
+Complaint & Report Forms:
+ copy
+---------------------------------
+| Title (text input)            |
+| Description (multi-line)      |
+| (Optional) Upload Photo       |
+| Submit Button                |
+---------------------------------
+New Customer Booking Form:
+ copy
+---------------------------------
+| Customer Name                |
+| Contact Number               |
+| Address (multi-line)         |
+| Preferred Installation Date  |
+| Submit Button                |
+---------------------------------
+Contact Us Screen:
+ copy
+---------------------------------
+| Phone: 123-456-7890          |
+| Email: support@veefibe.com   |
+| WhatsApp Contacts:           |
+| -> 9119977767 (tap to chat) |
+| -> 7571989909 (tap to chat) |
+| -> 8756440001 (tap to chat) |
+---------------------------------
+2. Functional Specifications
+A. Complaint Submission (Internet Issues)
+Form inputs:
+Title (mandatory)
+Description (mandatory)
+Optional photo upload (camera/gallery)
+Validate inputs before submission.
+Store submissions locally or send to company server via API.
+Confirmation prompt and success notification upon submission.
+Optionally, allow users to track complaint status (if backend available).
+B. CCTV Reporting
+Similar form structure as complaint submission.
+Fields:
+Title
+Description
+Optional photo/video upload
+Submission handled the same way.
+C. New Customer Booking
+Form inputs:
+Customer Full Name
+Contact Number (validated format)
+Address
+Preferred Installation Date (Date picker)
+Submit triggers booking request.
+Confirmation message displayed after successful submission.
+D. Contact Options
+Display phone numbers and emails with clickable functionality:
+Tap phone number to call.
+Tap email to open mail client.
+WhatsApp links for three specified numbers:
+Launch WhatsApp chat directly with each number.
+Optional live chat or chatbot integration (future enhancement).
+3. Integration Details for WhatsApp Links
+Use WhatsApp's URI scheme to open chats:
+URL format: https://wa.me/<number>
+Example for number 9119977767: https://wa.me/9119977767
+In Android Intent, open this URL in WhatsApp app if installed, fallback to browser if not.
+Display WhatsApp contact buttons or links in "Contact Us" screen with each number clearly labeled.
+Ensure app requests necessary permissions (internet access) for launching external apps.
+4. User Experience Considerations
+Navigation
+Use simple, obvious buttons on the home screen.
+Avoid deep nested menus; keep user flows to 2-3 screens max per function.
+Floating Action Button (FAB) can be used contextually for quick actions, but minimal.
+Accessibility
+Sufficient color contrast aligned with brand colors.
+Large tappable areas for buttons.
+Support for screen readers (content descriptions on buttons and inputs).
+Support adjustable font sizes / compatible with Android Accessibility settings.
+Simple input fields avoiding jargon or technical terms.
+Performance & Security
+Store no sensitive user info on device unnecessarily.
+Use secure networking protocols (HTTPS) for any data submission.
+Input validations to avoid injection or malicious data.
+Optional privacy policy link in the app.
+Compatibility
+Target SDK: latest stable Android version.
+Minimum SDK: around API 21 (Android 5.0 Lollipop) for broader user reach.
+Responsive layouts for phones and tablets.
