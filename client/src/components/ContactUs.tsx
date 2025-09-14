@@ -14,7 +14,7 @@ const contactInfo = {
   whatsapp: [
     { number: "9119977767", label: "Technical Support" },
     { number: "7571989909", label: "Customer Service" },
-    { number: "8756440001", label: "Installation Queries" },
+    { number: "8382977767", label: "Installation Queries" },
   ],
 };
 
