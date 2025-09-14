@@ -1,6 +1,6 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Wifi, WifiOff, Clock } from "lucide-react";
+import { ArrowLeft, Wifi, WifiOff, Clock, CreditCard } from "lucide-react";
 
 interface ComplaintSelectionProps {
   onSelect: (type: string) => void;
@@ -29,6 +29,13 @@ export function ComplaintSelection({ onSelect, onBack }: ComplaintSelectionProps
       description: "Internet keeps disconnecting and reconnecting",
       icon: Wifi,
       testId: "option-intermittent"
+    },
+    {
+      id: "recharge-payment",
+      title: "Recharge / Payment Related",
+      description: "Issues with billing, recharge, or payment processing",
+      icon: CreditCard,
+      testId: "option-recharge-payment"
     }
   ];
 
